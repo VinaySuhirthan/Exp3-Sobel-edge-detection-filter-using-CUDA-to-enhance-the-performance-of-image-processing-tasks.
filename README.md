@@ -142,14 +142,17 @@ int main() {
 ### ORIGINAL IMAGE :
 
 
-![Uploading Passport size photo.jpg…]()
+<img width="402" height="520" alt="Passport size photo" src="https://github.com/user-attachments/assets/e5dda77a-d4bc-4856-bbbf-ccc1ff84dfe7" />
 
 
 
 
 ### SOBELFILTER IMAGE :
 
-<img width="643" height="522" alt="image" src="https://github.com/user-attachments/assets/986bae02-e0c7-46cf-a62e-6fd4837e6f34" />
+
+<img width="505" height="561" alt="image" src="https://github.com/user-attachments/assets/f08f7a27-6140-4640-b9bd-94cc1e216129" />
+
+
 
 
 
