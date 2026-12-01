@@ -140,7 +140,11 @@ int main() {
 
 ## OUTPUT:
 ### ORIGINAL IMAGE :
-<img width="643" height="495" alt="images" src="https://github.com/user-attachments/assets/a9ebe2d1-ae35-4aea-a359-f82fc0da372c" />
+
+
+![Uploading Passport size photo.jpg…]()
+
+
 
 
 ### SOBELFILTER IMAGE :
